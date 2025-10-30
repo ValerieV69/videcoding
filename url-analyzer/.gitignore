@@ -1,0 +1,35 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers d'environnement
+.env
+
+# Fichiers de configuration sensible
+config.local.php
+
+# Fichiers de logs
+*.log
+
+# Dossiers de dépendances
+/vendor/
+
+# Fichiers temporaires
+*.tmp
+*.swp
+*~
+
+# Fichiers de développement
+.idea/
+.vscode/
+*.sublime-*
+
+# Fichiers de cache
+.phpunit.result.cache
+
+# Fichiers de déploiement
+build/
+dist/
+
+# Fichiers de configuration personnalisée
+*.local.php
